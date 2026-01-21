@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# If request is already for /public, stop rewriting
+RewriteCond %{REQUEST_URI} ^/public/ [NC]
+RewriteRule ^ - [L]
+
+# If file or directory exists in root, serve it normally
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Otherwise, route everything into /public
+RewriteRule ^(.*)$ public/$1 [L]

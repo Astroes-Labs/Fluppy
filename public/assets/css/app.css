@@ -1,0 +1,61 @@
+@font-face {
+  font-family: 'Pixel';
+  src: url('/assets/fonts/pixel.ttf');
+}
+
+:root {
+  --bg: #050505;
+  --card: #0d0d0d;
+  --border: #1f1f1f;
+  --accent: #7cff00;
+  --accent-dim: #4fa300;
+  --danger: #ff3b3b;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: monospace;
+}
+
+.pixel {
+  font-family: 'Pixel', monospace;
+  letter-spacing: 0.08em;
+}
+
+.pixel-card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  box-shadow: 0 0 0 2px #000;
+}
+
+.pixel-btn {
+  border: 2px solid white;
+  padding: 10px 16px;
+  background: black;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pixel-btn:hover {
+  background: var(--accent);
+  color: black;
+}
+
+.pixel-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pixel-input {
+  background: black;
+  border: 2px solid var(--border);
+  padding: 10px;
+  width: 100%;
+  color: white;
+}
+
+.pixel-step {
+  font-size: 10px;
+  opacity: 0.6;
+}
