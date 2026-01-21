@@ -19,12 +19,18 @@ $settings = get_settings($pdo);
 <link rel="stylesheet" href="./assets/css/app.css">
 </head>
 
-<body class="min-h-screen">
+<body class="min-h-screen relative overflow-x-hidden">
 
-<img src="./assets/images/fluppy-header.jpg"
-     class="w-full max-h-64 object-cover border-b-2 border-black">
+<!-- CLOUDS -->
+<div class="cloud cloud-1"></div>
+<div class="cloud cloud-2"></div>
+<div class="cloud cloud-3"></div>
 
-<div class="max-w-md mx-auto mt-6 p-4 pixel-card">
+<!-- HEADER -->
+<img src="./assets/images/fluppy-header.jpg" class="flup-header">
+
+<!-- MAIN CARD -->
+<div class="max-w-md mx-auto mt-6 p-4 pixel-card relative z-10">
 
 <div class="pixel-step mb-2">STEP 1 / 3</div>
 
@@ -45,14 +51,14 @@ $settings = get_settings($pdo);
 
   <a target="_blank"
      href="<?= $settings['twitter_follow_url'] ?>"
-     class="block mb-2 underline">
-    Follow Twitter
+     class="pixel-link">
+    FOLLOW TWITTER
   </a>
 
   <a target="_blank"
      href="<?= $settings['twitter_like_url'] ?>"
-     class="block mb-4 underline">
-    Like pinned tweet
+     class="pixel-link mb-4">
+    LIKE PINNED TWEET
   </a>
 
   <label class="block mb-2">
@@ -98,12 +104,21 @@ $settings = get_settings($pdo);
 </div>
 
 <!-- SUCCESS -->
-<div id="step-success" class="hidden text-center">
+<div id="step-success" class="hidden pixel-success">
   <p class="pixel text-sm">
     <?= htmlspecialchars($settings['success_message']) ?>
   </p>
 </div>
 
+</div>
+
+<!-- GRASS -->
+<div class="grass-strip">
+  <div class="grass-blade"></div>
+  <div class="grass-blade"></div>
+  <div class="grass-blade"></div>
+  <div class="grass-blade"></div>
+  <div class="grass-blade"></div>
 </div>
 
 <script src="./assets/js/fingerprint.js"></script>
